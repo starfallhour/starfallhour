@@ -1,11 +1,14 @@
-### Hi, I'm DDDS (`@starfallhour`)
+﻿### `@starfallhour`
 
-Working on Python, PyTorch, and AI infrastructure — mostly local LLM serving, inference optimization, and practical agent tooling.
+Building lightweight tools for local LLM serving, desktop agents, and AI infrastructure.
 
-#### Focus Areas
-- **LLM Serving & Inference**: low-VRAM local inference, quantization / layerwise casting, OpenAI-compatible serving paths
-- **Agent Tooling & Automation**: MCP servers, reproducible evaluation harnesses, and developer workflows
-- **Open Source**: small, test-backed bug fixes across Python ML frameworks and inference engines
+#### Projects
+- **[kvmeter](https://github.com/starfallhour/kvmeter)** — Zero-dependency Python CLI for estimating LLM VRAM & KV-cache budgets across MHA, GQA, MLA, SWA, Hybrid, and MoE architectures (offline GGUF / HF `config.json`).
+- **[cua-w](https://github.com/starfallhour/cua-w)** — Native Rust Windows Computer-Use Agent engine and stdio MCP server (~700 KB binary, Win32 / UIAutomation / GDI).
+
+#### Focus
+- **LLM Serving & Inference**: low-VRAM local inference, KV-cache quantization, hybrid attention, and OpenAI-compatible serving paths
+- **Agent Tooling**: lightweight MCP servers, native OS automation, and reproducible evaluation harnesses
 
 #### Stack
-`Python` · `PyTorch` · `CUDA / CPU Inference` · `Linux` · `Git`
+`Python` · `Rust` · `PyTorch` · `Win32 / MCP` · `Linux`
