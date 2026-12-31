@@ -1,4 +1,4 @@
-﻿### `@starfallhour`
+### `@starfallhour`
 
 Building lightweight tools for local LLM serving, desktop agents, and AI infrastructure.
 
